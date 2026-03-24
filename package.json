@@ -1,0 +1,16 @@
+{
+  "name": "gravity-keyboard",
+  "version": "1.0.0",
+  "description": "A gravity-based keyboard experiment",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "matter-js",
+    "physics",
+    "keyboard"
+  ],
+  "author": "",
+  "license": "ISC"
+}
